@@ -1,6 +1,6 @@
 # Fractional De Giorgi Conjecture
 
-This repository collects manuscripts and drafts on the fractional De Giorgi conjecture for the fractional Allen–Cahn equation $(-\Delta)^s u = u - u^3$. Together the drafts cover dimension four across $0 < s < 1$, dimension five for small $s > 0$, dimension seven for $s = 1/20$ via a nonplanar entire minimizer, dimension eight at $s = 1/20$ via a monotone nonplanar entire minimizer, dimension eight in the two regimes near the endpoints $s = 1/2$ and $s = 1$, and dimension eight/nine for $0 < s < 1/2$ via nonplanar entire solutions and minimizers. The first five manuscripts concern one-dimensional symmetry and related rigidity results; the two new manuscripts construct nonplanar entire solutions and minimizers, complementing those symmetry results and illustrating the interplay between dimension and the fractional range.
+This repository collects manuscripts and drafts on the fractional De Giorgi conjecture for the fractional Allen–Cahn equation $(-\Delta)^s u = u - u^3$. Together the drafts cover dimension four across $0 < s < 1$, dimension five for small $s > 0$, dimension seven for $s = 1/20$ via a nonplanar entire minimizer, dimension eight at $s = 1/20$ via a monotone nonplanar entire minimizer, dimension eight in the two regimes near the endpoints $s = 1/2$ and $s = 1$, and dimension eight/nine for $0 < s < 1/2$ via nonplanar entire solutions and minimizers. The first five manuscripts concern one-dimensional symmetry and related rigidity results; the two new manuscripts construct nonplanar entire solutions and minimizers, complementing those symmetry results and illustrating the interplay between dimension and the fractional range. Additionally, Manuscripts 11 and 12 extend the dimension-seven and dimension-eight nonplanar constructions to the full stable range $0 < 2s \le \sigma_{4,3}$ of the $(4,3)$ Lawson cone.
 
 **Draft status:** All manuscripts present candidate proofs. The team is
 continuing to verify every argument. The summaries below describe the
@@ -204,6 +204,34 @@ For the fixed order $s = 1/20$, the manuscript constructs a smooth entire minimi
 
 * * *
 
+### 11. A construction of nonplanar fractional Allen–Cahn minimizers in dimension seven
+
+**[Read the PDF](https://github.com/mingfeng87/Fractional-De-Giorgi-Conjecture-Results/blob/main/non_planar_N7_minimizer.pdf)**
+
+| Detail | Value |
+|---|---|
+| **Dimension** | $7$ |
+| **Range** | $0 < 2s \le \sigma_{4,3}$ |
+| **Length** | 155 pages |
+
+For each fixed $0 < 2s \le \sigma_{4,3}$, the manuscript constructs a family of nonplanar minimizers of the fractional Allen–Cahn energy in dimension seven, where the sharp interface has order $\sigma = 2s$ for the equation $(-\Delta)^s u = u - u^3$. The construction uses the stationary $(4,3)$ Lawson cone and its two strict cap comparisons. The draft status note states that the candidate proof was obtained on November 17, 2026, through extensive dialogue-based training with AI and is currently under verification.
+
+* * *
+
+### 12. A nonplanar monotone solution of the fractional Allen–Cahn equation in dimension eight
+
+**[Read the PDF](https://github.com/mingfeng87/Fractional-De-Giorgi-Conjecture-Results/blob/main/non_planar_N8_monotone.pdf)**
+
+| Detail | Value |
+|---|---|
+| **Dimension** | $8$ |
+| **Range** | $0 < 2s \le \sigma_{4,3}$ (including the critical order) |
+| **Length** | 14 pages |
+
+For each $0 < 2s \le \sigma_{4,3}$, the manuscript constructs a bounded entire solution of the fractional Allen–Cahn equation on $\mathbb{R}^8$ whose derivative in the eighth coordinate is positive everywhere and which is not a function of one linear coordinate. The solution minimizes the energy against all compact perturbations. The proof uses the reflection symmetry and unrestricted minimality of a seven-dimensional minimizer, fixes the value at the origin and the increase over one vertical unit on expanding cylinders, and shows that the prescribed increase is smaller than that of the vertical layer with the same value at the origin. The construction also applies at the critical order. The draft status note states that the candidate proof was obtained on November 20, 2026, through extensive dialogue-based training with AI and is currently under verification.
+
+* * *
+
 ## Citing a manuscript
 
 Use the full manuscript title and the date printed in the PDF, use M. Zhao et al. as the author of PDF files. Include the
@@ -227,6 +255,8 @@ so that the cited draft can be identified after revisions.
 | [`fractional-de-giorgi-5d-small-s.pdf`](https://github.com/mingfeng87/Fractional-De-Giorgi-Conjecture-Results/blob/main/fractional-de-giorgi-5d-small-s.pdf) | Dimension 5, small $$s$$ |
 | [`nonplanar_fractional_allen_cahn_minimizer_r7.pdf`](https://github.com/mingfeng87/Fractional-De-Giorgi-Conjecture-Results/blob/main/nonplanar_fractional_allen_cahn_minimizer_r7.pdf) | Dimension 7, $s = 1/20$, nonplanar entire minimizer |
 | [`fractional_allen_cahn_r8_construction.pdf`](https://github.com/mingfeng87/Fractional-De-Giorgi-Conjecture-Results/blob/main/fractional_allen_cahn_r8_construction.pdf) | Dimension 8, $s = 1/20$, monotone nonplanar entire minimizer |
+| [`non_planar_N7_minimizer.pdf`](https://github.com/mingfeng87/Fractional-De-Giorgi-Conjecture-Results/blob/main/non_planar_N7_minimizer.pdf) | Dimension 7, $0 < 2s \le \sigma_{4,3}$, nonplanar minimizers |
+| [`non_planar_N8_monotone.pdf`](https://github.com/mingfeng87/Fractional-De-Giorgi-Conjecture-Results/blob/main/non_planar_N8_monotone.pdf) | Dimension 8, $0 < 2s \le \sigma_{4,3}$, monotone nonplanar solution |
 | [`docs/`](https://github.com/mingfeng87/Fractional-De-Giorgi-Conjecture/tree/main/docs) | Documentation site files |
 | [`SECURITY.md`](https://github.com/mingfeng87/Fractional-De-Giorgi-Conjecture/blob/main/SECURITY.md) | Security policy |
 
